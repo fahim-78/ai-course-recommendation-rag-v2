@@ -1,0 +1,9 @@
+Course: CS509 - Edge AI Systems
+
+Prerequisites:
+- CS330
+
+Description:
+AI on mobile and embedded devices.
+
+Credits: 4

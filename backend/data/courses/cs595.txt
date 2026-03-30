@@ -1,0 +1,9 @@
+Course: CS595 - Software Development Course 595
+
+Prerequisites:
+- CS594
+
+Description:
+Modern development practices and applications.
+
+Credits: 4

@@ -1,0 +1,9 @@
+Course: CS570 - Advanced Networking
+
+Prerequisites:
+- CS113
+
+Description:
+Network protocols deep dive.
+
+Credits: 4

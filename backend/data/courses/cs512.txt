@@ -1,0 +1,9 @@
+Course: CS512 - AI Agents Systems
+
+Prerequisites:
+- CS440
+
+Description:
+Autonomous reasoning agents.
+
+Credits: 4

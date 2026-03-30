@@ -1,0 +1,9 @@
+Course: CS583 - Cloud Architecture Course 583
+
+Prerequisites:
+- CS582
+
+Description:
+Designing cloud systems and applications.
+
+Credits: 4

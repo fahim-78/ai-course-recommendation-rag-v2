@@ -1,0 +1,9 @@
+Course: CS440 - Computer Vision
+
+Prerequisites:
+- CS401
+
+Description:
+Image processing, object detection, CNNs.
+
+Credits: 4

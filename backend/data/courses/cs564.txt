@@ -1,0 +1,9 @@
+Course: CS564 - Event Driven Systems
+
+Prerequisites:
+- CS552
+
+Description:
+Reactive architectures.
+
+Credits: 4

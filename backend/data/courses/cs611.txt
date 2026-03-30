@@ -1,0 +1,9 @@
+Course: CS611 - Cybersecurity Course 611
+
+Prerequisites:
+- CS610
+
+Description:
+Advanced security concepts and applications.
+
+Credits: 4

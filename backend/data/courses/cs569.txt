@@ -1,0 +1,9 @@
+Course: CS569 - Kubernetes Security
+
+Prerequisites:
+- CS554
+
+Description:
+Cluster protection techniques.
+
+Credits: 4

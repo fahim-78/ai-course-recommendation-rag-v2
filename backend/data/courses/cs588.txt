@@ -1,0 +1,9 @@
+Course: CS588 - Cloud Architecture Course 588
+
+Prerequisites:
+- CS587
+
+Description:
+Designing cloud systems and applications.
+
+Credits: 4

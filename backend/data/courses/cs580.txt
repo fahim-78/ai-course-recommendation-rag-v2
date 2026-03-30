@@ -1,0 +1,9 @@
+Course: CS580 - Capstone Systems Project
+
+Prerequisites:
+- CS546
+
+Description:
+Final system design project.
+
+Credits: 4

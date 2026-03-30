@@ -1,0 +1,9 @@
+Course: CS552 - Streaming Systems
+
+Prerequisites:
+- CS551
+
+Description:
+Kafka, real-time data pipelines.
+
+Credits: 4

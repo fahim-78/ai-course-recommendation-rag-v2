@@ -1,0 +1,9 @@
+Course: CS623 - Cloud Architecture Course 623
+
+Prerequisites:
+- CS622
+
+Description:
+Designing cloud systems and applications.
+
+Credits: 4

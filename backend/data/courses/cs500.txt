@@ -1,0 +1,9 @@
+Course: CS500 - Applied Machine Learning
+
+Prerequisites:
+- CS301
+
+Description:
+Real-world ML pipelines, feature engineering, model evaluation.
+
+Credits: 4

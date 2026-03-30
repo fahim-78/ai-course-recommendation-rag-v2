@@ -1,0 +1,25 @@
+Program: Bachelor of Software Engineering
+
+Core Requirements:
+- CS101
+- CS102
+- CS201
+- CS210 (OOP)
+- CS350 (Software Engineering)
+- CS380 (DevOps Engineering)
+
+Electives:
+- Choose any 3 from:
+  - CS240 (Web Development)
+  - CS280 (Mobile App Development)
+  - CS370 (Cloud Computing)
+  - CS390 (Big Data)
+
+Project Requirement:
+- Must complete a software project course in final year
+
+Credit Requirement:
+- Minimum total credits: 120
+
+Additional Rule:
+- At least 40 credits must be software-focused courses

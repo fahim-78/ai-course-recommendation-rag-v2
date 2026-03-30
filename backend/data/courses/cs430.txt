@@ -1,0 +1,9 @@
+Course: CS430 - Natural Language Processing
+
+Prerequisites:
+- CS401
+
+Description:
+Text processing, transformers, NLP pipelines.
+
+Credits: 4

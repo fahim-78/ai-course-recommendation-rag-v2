@@ -1,0 +1,9 @@
+Course: CS590 - Software Development Course 590
+
+Prerequisites:
+- CS589
+
+Description:
+Modern development practices and applications.
+
+Credits: 4

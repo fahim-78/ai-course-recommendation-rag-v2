@@ -1,0 +1,9 @@
+Course: CS631 - Cybersecurity Course 631
+
+Prerequisites:
+- CS630
+
+Description:
+Advanced security concepts and applications.
+
+Credits: 4

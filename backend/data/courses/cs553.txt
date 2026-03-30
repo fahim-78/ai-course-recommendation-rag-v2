@@ -1,0 +1,9 @@
+Course: CS553 - DevOps Automation
+
+Prerequisites:
+- CS360
+
+Description:
+Infrastructure as code.
+
+Credits: 4

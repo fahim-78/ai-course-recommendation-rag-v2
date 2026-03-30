@@ -1,0 +1,9 @@
+Course: CS526 - Natural Language Processing Advanced
+
+Prerequisites:
+- CS430
+
+Description:
+Advanced NLP techniques.
+
+Credits: 4

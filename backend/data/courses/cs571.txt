@@ -1,0 +1,9 @@
+Course: CS571 - Software Architecture Patterns
+
+Prerequisites:
+- CS545
+
+Description:
+MVC, microservices, layered architecture.
+
+Credits: 4

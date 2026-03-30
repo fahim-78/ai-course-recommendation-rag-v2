@@ -1,0 +1,9 @@
+Course: CS370 - Cloud Computing
+
+Prerequisites:
+- CS340 OR CS320
+
+Description:
+Cloud services, virtualization, scalability.
+
+Credits: 3

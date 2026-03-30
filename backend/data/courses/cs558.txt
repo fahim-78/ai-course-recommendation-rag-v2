@@ -1,0 +1,9 @@
+Course: CS558 - Edge Computing Systems
+
+Prerequisites:
+- CS509
+
+Description:
+Distributed edge architectures.
+
+Credits: 4

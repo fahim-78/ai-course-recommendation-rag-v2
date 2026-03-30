@@ -1,0 +1,9 @@
+Course: CS549 - Compiler Design
+
+Prerequisites:
+- CS117
+
+Description:
+Parsing, lexing, optimization.
+
+Credits: 4

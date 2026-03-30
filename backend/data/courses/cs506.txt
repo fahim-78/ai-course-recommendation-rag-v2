@@ -1,0 +1,9 @@
+Course: CS506 - AI Ethics and Safety
+
+Prerequisites:
+- CS350
+
+Description:
+Responsible AI, fairness, governance.
+
+Credits: 4

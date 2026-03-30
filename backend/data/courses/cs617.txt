@@ -1,0 +1,9 @@
+Course: CS617 - Data Analysis Course 617
+
+Prerequisites:
+- CS616
+
+Description:
+Analyzing large datasets and applications.
+
+Credits: 4

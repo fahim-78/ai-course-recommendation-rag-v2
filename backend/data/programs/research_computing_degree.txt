@@ -1,0 +1,19 @@
+Program: Bachelor of Research Computing
+
+Duration: 4 Years
+
+Core Courses:
+- CS103 Discrete Mathematics
+- CS117 Theory of Computation
+- CS400 Deep Learning
+- CS560 Quantum Computing Basics
+
+Focus Areas:
+- Research in AI
+- Algorithms
+- Theoretical CS
+
+Career Paths:
+- Research Scientist
+- Academic Researcher
+- PhD Pathway

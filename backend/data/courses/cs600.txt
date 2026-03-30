@@ -1,0 +1,9 @@
+Course: CS600 - Software Development Course 600
+
+Prerequisites:
+- CS599
+
+Description:
+Modern development practices and applications.
+
+Credits: 4

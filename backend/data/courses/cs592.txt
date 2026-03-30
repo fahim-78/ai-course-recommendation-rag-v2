@@ -1,0 +1,9 @@
+Course: CS592 - Data Analysis Course 592
+
+Prerequisites:
+- CS591
+
+Description:
+Analyzing large datasets and applications.
+
+Credits: 4

@@ -1,0 +1,9 @@
+Course: CS520 - AI Cloud Deployment
+
+Prerequisites:
+- CS330
+
+Description:
+Deploying AI models on AWS/GCP.
+
+Credits: 4

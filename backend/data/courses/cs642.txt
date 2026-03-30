@@ -1,0 +1,9 @@
+Course: CS642 - Data Analysis Course 642
+
+Prerequisites:
+- CS641
+
+Description:
+Analyzing large datasets and applications.
+
+Credits: 4

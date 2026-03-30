@@ -1,0 +1,9 @@
+Course: CS270 - Cybersecurity Fundamentals
+
+Prerequisites:
+- CS201
+
+Description:
+Security principles, encryption, authentication.
+
+Credits: 3

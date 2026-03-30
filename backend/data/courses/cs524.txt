@@ -1,0 +1,9 @@
+Course: CS524 - AI Security
+
+Prerequisites:
+- CS270
+
+Description:
+Adversarial attacks and defenses.
+
+Credits: 4

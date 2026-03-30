@@ -1,0 +1,9 @@
+Course: CS548 - Operating System Internals
+
+Prerequisites:
+- CS105
+
+Description:
+Kernel design, scheduling.
+
+Credits: 4

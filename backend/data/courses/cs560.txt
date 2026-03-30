@@ -1,0 +1,9 @@
+Course: CS560 - Quantum Computing Basics
+
+Prerequisites:
+- CS103
+
+Description:
+Quantum gates, qubits.
+
+Credits: 4

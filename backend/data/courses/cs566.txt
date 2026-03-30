@@ -1,0 +1,9 @@
+Course: CS566 - Data Engineering Systems
+
+Prerequisites:
+- CS310
+
+Description:
+ETL pipelines.
+
+Credits: 4

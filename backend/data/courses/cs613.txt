@@ -1,0 +1,9 @@
+Course: CS613 - Cloud Architecture Course 613
+
+Prerequisites:
+- CS612
+
+Description:
+Designing cloud systems and applications.
+
+Credits: 4

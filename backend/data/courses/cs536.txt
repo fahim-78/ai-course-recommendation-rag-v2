@@ -1,0 +1,9 @@
+Course: CS536 - Advanced Optimization for ML
+
+Prerequisites:
+- CS301
+
+Description:
+Gradient descent variants, second-order methods.
+
+Credits: 4

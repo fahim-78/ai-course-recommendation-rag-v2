@@ -1,0 +1,9 @@
+Course: CS572 - Software Reliability Engineering
+
+Prerequisites:
+- CS556
+
+Description:
+System fault tolerance.
+
+Credits: 4

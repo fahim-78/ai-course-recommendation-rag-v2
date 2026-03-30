@@ -1,0 +1,9 @@
+Course: CS562 - Cloud Infrastructure Design
+
+Prerequisites:
+- CS330
+
+Description:
+Scalable cloud architecture.
+
+Credits: 4

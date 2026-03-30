@@ -1,0 +1,9 @@
+Course: CS635 - Software Development Course 635
+
+Prerequisites:
+- CS634
+
+Description:
+Modern development practices and applications.
+
+Credits: 4

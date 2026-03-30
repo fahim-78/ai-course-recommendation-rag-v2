@@ -1,0 +1,9 @@
+Course: CS565 - Distributed Databases
+
+Prerequisites:
+- CS550
+
+Description:
+NoSQL, sharding, replication.
+
+Credits: 4

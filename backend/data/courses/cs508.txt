@@ -1,0 +1,9 @@
+Course: CS508 - AI for Robotics
+
+Prerequisites:
+- CS350
+
+Description:
+Perception and control systems.
+
+Credits: 4

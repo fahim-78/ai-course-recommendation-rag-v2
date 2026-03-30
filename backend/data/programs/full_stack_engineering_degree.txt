@@ -1,0 +1,20 @@
+Program: Bachelor of Full Stack Engineering
+
+Duration: 4 Years
+
+Core Courses:
+- CS101 Programming
+- CS111 Web Technologies
+- CS210 Web Development Advanced
+- CS240 Full Stack Development
+- CS563 API Design Systems
+
+Focus Areas:
+- Frontend + Backend
+- APIs
+- System Integration
+
+Career Paths:
+- Full Stack Developer
+- Backend Engineer
+- Frontend Engineer

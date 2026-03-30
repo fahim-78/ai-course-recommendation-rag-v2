@@ -1,0 +1,9 @@
+Course: CS573 - Large Scale Web Systems
+
+Prerequisites:
+- CS240
+
+Description:
+Web scaling techniques.
+
+Credits: 4

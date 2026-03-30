@@ -1,0 +1,9 @@
+Course: CS607 - Data Analysis Course 607
+
+Prerequisites:
+- CS606
+
+Description:
+Analyzing large datasets and applications.
+
+Credits: 4

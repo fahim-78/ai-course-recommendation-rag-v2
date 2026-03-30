@@ -1,0 +1,9 @@
+Course: CS532 - AI for Finance
+
+Prerequisites:
+- CS500
+
+Description:
+Fraud detection, algorithmic trading.
+
+Credits: 4

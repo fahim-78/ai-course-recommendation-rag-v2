@@ -1,0 +1,9 @@
+Course: CS510 - Advanced Deep Learning
+
+Prerequisites:
+- CS501
+
+Description:
+CNN, RNN, attention, optimization.
+
+Credits: 4

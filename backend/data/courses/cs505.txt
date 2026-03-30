@@ -1,0 +1,9 @@
+Course: CS505 - Explainable AI
+
+Prerequisites:
+- CS400
+
+Description:
+Model interpretability and transparency techniques.
+
+Credits: 4

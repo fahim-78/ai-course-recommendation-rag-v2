@@ -1,0 +1,9 @@
+Course: CS593 - Cloud Architecture Course 593
+
+Prerequisites:
+- CS592
+
+Description:
+Designing cloud systems and applications.
+
+Credits: 4

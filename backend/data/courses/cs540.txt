@@ -1,0 +1,9 @@
+Course: CS540 - Distributed Computing Advanced
+
+Prerequisites:
+- CS320
+
+Description:
+Consensus algorithms, Paxos, Raft.
+
+Credits: 4

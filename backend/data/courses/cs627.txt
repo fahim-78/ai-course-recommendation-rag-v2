@@ -1,0 +1,9 @@
+Course: CS627 - Data Analysis Course 627
+
+Prerequisites:
+- CS626
+
+Description:
+Analyzing large datasets and applications.
+
+Credits: 4

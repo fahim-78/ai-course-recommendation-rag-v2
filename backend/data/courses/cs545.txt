@@ -1,0 +1,9 @@
+Course: CS545 - System Design Fundamentals
+
+Prerequisites:
+- CS340
+
+Description:
+Scalability, caching, load balancing.
+
+Credits: 4

@@ -1,0 +1,9 @@
+Course: CS220 - Computer Organization
+
+Prerequisites:
+- CS102
+
+Description:
+Digital logic, CPU architecture, memory systems.
+
+Credits: 3

@@ -1,0 +1,9 @@
+Course: CS567 - Infrastructure Monitoring
+
+Prerequisites:
+- CS522
+
+Description:
+Logs, metrics, tracing.
+
+Credits: 4

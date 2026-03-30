@@ -1,0 +1,10 @@
+Course: CS360 - Distributed Systems
+
+Prerequisites:
+- CS320
+- CS340
+
+Description:
+Distributed computing, consensus, fault tolerance.
+
+Credits: 4

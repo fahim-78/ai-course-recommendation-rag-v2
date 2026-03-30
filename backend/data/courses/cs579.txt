@@ -1,0 +1,9 @@
+Course: CS579 - Enterprise Software Systems
+
+Prerequisites:
+- CS571
+
+Description:
+Large business systems.
+
+Credits: 4

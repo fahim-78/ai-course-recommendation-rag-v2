@@ -1,0 +1,9 @@
+Course: CS240 - Web Development
+
+Prerequisites:
+- CS102
+
+Description:
+HTML, CSS, JavaScript, and backend basics.
+
+Credits: 3

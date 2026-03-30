@@ -1,0 +1,9 @@
+Course: CS605 - Software Development Course 605
+
+Prerequisites:
+- CS604
+
+Description:
+Modern development practices and applications.
+
+Credits: 4

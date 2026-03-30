@@ -1,0 +1,9 @@
+Course: CS587 - Data Analysis Course 587
+
+Prerequisites:
+- CS586
+
+Description:
+Analyzing large datasets and applications.
+
+Credits: 4

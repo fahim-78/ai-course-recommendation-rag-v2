@@ -1,0 +1,9 @@
+Course: CS533 - AI Ops and Automation
+
+Prerequisites:
+- CS521
+
+Description:
+Automating AI lifecycles.
+
+Credits: 4

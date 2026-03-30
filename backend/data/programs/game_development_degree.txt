@@ -1,0 +1,19 @@
+Program: Bachelor of Game Development
+
+Duration: 4 Years
+
+Core Courses:
+- CS101 Programming
+- CS118 Mobile Development
+- CS420 Computer Vision
+- CS470 Parallel Computing
+
+Focus Areas:
+- Game Engines
+- Graphics Programming
+- Physics Simulation
+
+Career Paths:
+- Game Developer
+- Graphics Programmer
+- Unity/Unreal Engineer

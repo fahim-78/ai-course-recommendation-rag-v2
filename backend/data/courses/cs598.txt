@@ -1,0 +1,9 @@
+Course: CS598 - Cloud Architecture Course 598
+
+Prerequisites:
+- CS597
+
+Description:
+Designing cloud systems and applications.
+
+Credits: 4

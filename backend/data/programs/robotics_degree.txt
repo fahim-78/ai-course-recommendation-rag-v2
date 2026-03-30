@@ -1,0 +1,19 @@
+Program: Bachelor of Robotics Engineering
+
+Duration: 4 Years
+
+Core Courses:
+- CS101 Programming
+- CS508 AI for Robotics
+- CS220 Computer Organization
+- CS470 Parallel Computing
+
+Focus Areas:
+- Robotics AI
+- Control Systems
+- Automation
+
+Career Paths:
+- Robotics Engineer
+- Automation Engineer
+- AI Robotics Developer

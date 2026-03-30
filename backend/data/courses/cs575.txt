@@ -1,0 +1,9 @@
+Course: CS575 - GPU Programming
+
+Prerequisites:
+- CS470
+
+Description:
+CUDA programming.
+
+Credits: 4

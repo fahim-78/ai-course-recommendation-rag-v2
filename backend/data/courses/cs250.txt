@@ -1,0 +1,9 @@
+Course: CS260 - Human Computer Interaction
+
+Prerequisites:
+- CS102
+
+Description:
+User interface design and usability principles.
+
+Credits: 3

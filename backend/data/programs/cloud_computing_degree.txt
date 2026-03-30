@@ -1,0 +1,20 @@
+Program: Bachelor of Cloud Computing
+
+Duration: 4 Years
+
+Core Courses:
+- CS101 Programming
+- CS330 Cloud Computing
+- CS542 Cloud Native Systems
+- CS543 Serverless Computing
+- CS554 Kubernetes Engineering
+
+Focus Areas:
+- Cloud Infrastructure
+- Distributed Systems
+- DevOps
+
+Career Paths:
+- Cloud Engineer
+- DevOps Engineer
+- SRE

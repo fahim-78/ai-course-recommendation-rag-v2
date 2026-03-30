@@ -1,0 +1,9 @@
+Course: CS601 - Cybersecurity Course 601
+
+Prerequisites:
+- CS600
+
+Description:
+Advanced security concepts and applications.
+
+Credits: 4

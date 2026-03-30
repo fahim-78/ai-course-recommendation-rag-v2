@@ -1,0 +1,9 @@
+Course: CS511 - Reinforcement Learning Advanced
+
+Prerequisites:
+- CS430
+
+Description:
+Policy gradients, actor-critic methods.
+
+Credits: 4

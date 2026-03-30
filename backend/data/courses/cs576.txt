@@ -1,0 +1,9 @@
+Course: CS576 - Container Orchestration
+
+Prerequisites:
+- CS542
+
+Description:
+Docker + Kubernetes systems.
+
+Credits: 4

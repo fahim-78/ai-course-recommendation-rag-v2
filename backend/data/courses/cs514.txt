@@ -1,0 +1,9 @@
+Course: CS514 - Retrieval Augmented Generation
+
+Prerequisites:
+- CS410
+
+Description:
+Vector search + LLM integration.
+
+Credits: 4

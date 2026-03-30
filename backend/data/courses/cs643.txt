@@ -1,0 +1,9 @@
+Course: CS643 - Cloud Architecture Course 643
+
+Prerequisites:
+- CS642
+
+Description:
+Designing cloud systems and applications.
+
+Credits: 4

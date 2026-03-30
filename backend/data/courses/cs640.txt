@@ -1,0 +1,9 @@
+Course: CS640 - Software Development Course 640
+
+Prerequisites:
+- CS639
+
+Description:
+Modern development practices and applications.
+
+Credits: 4

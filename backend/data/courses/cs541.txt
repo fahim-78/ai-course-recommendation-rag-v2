@@ -1,0 +1,9 @@
+Course: CS541 - Microservices Architecture
+
+Prerequisites:
+- CS360
+
+Description:
+Scalable service-based systems.
+
+Credits: 4

@@ -1,0 +1,9 @@
+Course: CS501 - Advanced Neural Networks
+
+Prerequisites:
+- CS400
+
+Description:
+Deep neural architectures, optimization techniques.
+
+Credits: 4

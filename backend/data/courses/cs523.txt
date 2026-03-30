@@ -1,0 +1,9 @@
+Course: CS523 - Synthetic Data Generation
+
+Prerequisites:
+- CS400
+
+Description:
+Data augmentation using generative models.
+
+Credits: 4

@@ -1,0 +1,9 @@
+Course: CS597 - Data Analysis Course 597
+
+Prerequisites:
+- CS596
+
+Description:
+Analyzing large datasets and applications.
+
+Credits: 4

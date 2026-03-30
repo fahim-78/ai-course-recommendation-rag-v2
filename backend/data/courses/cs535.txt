@@ -1,0 +1,9 @@
+Course: CS535 - AI in Cybersecurity
+
+Prerequisites:
+- CS524
+
+Description:
+Using AI for threat hunting.
+
+Credits: 4

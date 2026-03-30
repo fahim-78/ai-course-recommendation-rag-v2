@@ -1,0 +1,9 @@
+Course: CS561 - Parallel Algorithms
+
+Prerequisites:
+- CS470
+
+Description:
+Efficient parallel computation.
+
+Credits: 4

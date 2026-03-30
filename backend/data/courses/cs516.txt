@@ -1,0 +1,9 @@
+Course: CS516 - Neural Information Retrieval
+
+Prerequisites:
+- CS514
+
+Description:
+Search systems using neural embeddings.
+
+Credits: 4

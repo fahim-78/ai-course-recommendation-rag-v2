@@ -1,0 +1,9 @@
+Course: CS531 - AI for Healthcare
+
+Prerequisites:
+- CS500
+
+Description:
+Clinical data analysis, medical imaging AI.
+
+Credits: 4

@@ -1,0 +1,9 @@
+Course: CS633 - Cloud Architecture Course 633
+
+Prerequisites:
+- CS632
+
+Description:
+Designing cloud systems and applications.
+
+Credits: 4

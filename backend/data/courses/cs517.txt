@@ -1,0 +1,9 @@
+Course: CS517 - AI Systems Design
+
+Prerequisites:
+- CS513
+
+Description:
+Architecture of scalable AI systems.
+
+Credits: 4

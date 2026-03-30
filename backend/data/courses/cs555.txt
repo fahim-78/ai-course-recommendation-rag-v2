@@ -1,0 +1,9 @@
+Course: CS555 - Cloud Security
+
+Prerequisites:
+- CS270
+
+Description:
+IAM, cloud threats.
+
+Credits: 4

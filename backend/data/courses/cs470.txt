@@ -1,0 +1,9 @@
+Course: CS470 - Parallel Computing
+
+Prerequisites:
+- CS320
+
+Description:
+Parallel algorithms, GPU computing.
+
+Credits: 4

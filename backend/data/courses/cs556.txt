@@ -1,0 +1,9 @@
+Course: CS556 - Site Reliability Engineering
+
+Prerequisites:
+- CS545
+
+Description:
+Reliability engineering practices.
+
+Credits: 4

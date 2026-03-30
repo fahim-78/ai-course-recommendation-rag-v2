@@ -1,0 +1,9 @@
+Course: CS519 - AutoML Systems
+
+Prerequisites:
+- CS301
+
+Description:
+Automated model selection and tuning.
+
+Credits: 4

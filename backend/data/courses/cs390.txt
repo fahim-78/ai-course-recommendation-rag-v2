@@ -1,0 +1,10 @@
+Course: CS390 - Big Data Analytics
+
+Prerequisites:
+- CS310
+- CS202
+
+Description:
+Data processing frameworks, Hadoop, Spark.
+
+Credits: 4

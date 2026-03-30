@@ -1,0 +1,9 @@
+Course: CS554 - Kubernetes Engineering
+
+Prerequisites:
+- CS542
+
+Description:
+Cluster management.
+
+Credits: 4

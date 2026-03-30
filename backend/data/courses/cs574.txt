@@ -1,0 +1,9 @@
+Course: CS574 - Distributed AI Systems
+
+Prerequisites:
+- CS514
+
+Description:
+AI at scale.
+
+Credits: 4

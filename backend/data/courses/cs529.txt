@@ -1,0 +1,9 @@
+Course: CS529 - Knowledge Graphs
+
+Prerequisites:
+- CS310
+
+Description:
+Graph-based data models for AI.
+
+Credits: 4

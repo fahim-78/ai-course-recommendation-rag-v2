@@ -1,0 +1,9 @@
+Course: CS608 - Cloud Architecture Course 608
+
+Prerequisites:
+- CS607
+
+Description:
+Designing cloud systems and applications.
+
+Credits: 4

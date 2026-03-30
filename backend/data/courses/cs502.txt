@@ -1,0 +1,9 @@
+Course: CS502 - Transformer Models
+
+Prerequisites:
+- CS410
+
+Description:
+Attention mechanisms, BERT, GPT architecture.
+
+Credits: 4

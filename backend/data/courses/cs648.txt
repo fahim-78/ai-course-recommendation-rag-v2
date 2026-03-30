@@ -1,0 +1,9 @@
+Course: CS648 - Cloud Architecture Course 648
+
+Prerequisites:
+- CS647
+
+Description:
+Designing cloud systems and applications.
+
+Credits: 4

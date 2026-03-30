@@ -1,0 +1,9 @@
+Course: CS568 - Cloud Cost Optimization
+
+Prerequisites:
+- CS330
+
+Description:
+Efficient cloud usage.
+
+Credits: 4

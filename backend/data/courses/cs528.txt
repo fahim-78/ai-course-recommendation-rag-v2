@@ -1,0 +1,9 @@
+Course: CS528 - Speech Processing
+
+Prerequisites:
+- CS330
+
+Description:
+Audio signal processing and recognition.
+
+Credits: 4

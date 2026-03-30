@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Course Planning Assistant</title>
+
+    <!-- Google Fonts: Syne (display) + DM Sans (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap"
+        rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ═══════════════════════════════════════════ HEADER ═══ -->
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="header-brand">
+                <div class="brand-icon">
+                    <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="18" cy="18" r="16" stroke="url(#grad1)" stroke-width="2" />
+                        <path d="M12 18 L18 10 L24 18 L18 26 Z" fill="url(#grad1)" opacity="0.9" />
+                        <circle cx="18" cy="18" r="3" fill="#fff" />
+                        <defs>
+                            <linearGradient id="grad1" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#00e5c3" />
+                                <stop offset="1" stop-color="#3b82f6" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <div class="brand-text">
+                    <h1>AI Course Planning Assistant</h1>
+                    <p>Smart prerequisite checking &amp; semester planning</p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <!-- Dark/Light mode toggle -->
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <span class="toggle-track">
+                        <span class="toggle-thumb">
+                            <i class="fa-solid fa-moon moon-icon"></i>
+                            <i class="fa-solid fa-sun sun-icon"></i>
+                        </span>
+                    </span>
+                </button>
+                <div class="header-badge">
+                    <span class="pulse-dot"></span>
+                    AI Online
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ═══════════════════════════════════════════ APP SHELL ═══ -->
+    <div class="app-shell">
+
+        <!-- ── SIDEBAR ────────────────────────────────────────── -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-inner">
+
+                <div class="sidebar-section">
+                    <div class="section-label">
+                        <i class="fa-solid fa-user-graduate"></i> Student Profile
+                    </div>
+
+                    <!-- Completed Courses Tag Input -->
+                    <div class="form-group">
+                        <label>Completed Courses</label>
+                        <div class="tag-input-wrapper" id="tagWrapper">
+                            <div class="tags-container" id="tagsContainer"></div>
+                            <input type="text" id="courseTagInput" class="tag-input" placeholder="e.g. CS101, MATH201…"
+                                autocomplete="off" />
+                        </div>
+                        <span class="hint">Press <kbd>Enter</kbd> or <kbd>,</kbd> to add</span>
+                    </div>
+
+                    <!-- Grades (optional) -->
+                    <div class="form-group">
+                        <label>Grades <span class="optional-tag">optional</span></label>
+                        <input type="text" id="gradesInput" class="form-input" placeholder="e.g. CS101:A, MATH201:B+" />
+                    </div>
+
+                    <!-- Target Major -->
+                    <div class="form-group">
+                        <label>Target Program / Major</label>
+                        <div class="select-wrapper">
+                            <select id="majorSelect" class="form-select">
+                                <option value="">-- Select Major --</option>
+                                <option value="cs">Computer Science</option>
+                                <option value="se">Software Engineering</option>
+                                <option value="ds">Data Science</option>
+                                <option value="ai">Artificial Intelligence</option>
+                                <option value="ce">Computer Engineering</option>
+                                <option value="math">Mathematics</option>
+                                <option value="phy">Physics</option>
+                                <option value="econ">Economics</option>
+                                <option value="bio">Biology</option>
+                                <option value="chem">Chemistry</option>
+                            </select>
+                            <i class="fa-solid fa-chevron-down select-arrow"></i>
+                        </div>
+                    </div>
+
+                    <!-- Max Credits -->
+                    <div class="form-group">
+                        <label>Max Credits per Semester</label>
+                        <div class="credits-input-wrapper">
+                            <button class="credits-btn" id="creditsMinus" aria-label="Decrease">
+                                <i class="fa-solid fa-minus"></i>
+                            </button>
+                            <input type="number" id="maxCredits" class="form-input credits-input" value="18" min="1"
+                                max="24" />
+                            <button class="credits-btn" id="creditsPlus" aria-label="Increase">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Term Toggle -->
+                    <div class="form-group">
+                        <label>Term</label>
+                        <div class="term-toggle" id="termToggle">
+                            <button class="term-btn active" data-term="Fall">
+                                <i class="fa-solid fa-leaf"></i> Fall
+                            </button>
+                            <button class="term-btn" data-term="Spring">
+                                <i class="fa-solid fa-seedling"></i> Spring
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Profile Summary -->
+                    <div class="profile-summary" id="profileSummary">
+                        <div class="summary-row">
+                            <span class="summary-label">Courses Done</span>
+                            <span class="summary-val" id="summaryCoursesCount">0</span>
+                        </div>
+                        <div class="summary-row">
+                            <span class="summary-label">Major</span>
+                            <span class="summary-val" id="summaryMajor">—</span>
+                        </div>
+                        <div class="summary-row">
+                            <span class="summary-label">Max Credits</span>
+                            <span class="summary-val" id="summaryCredits">18</span>
+                        </div>
+                        <div class="summary-row">
+                            <span class="summary-label">Term</span>
+                            <span class="summary-val" id="summaryTerm">Fall</span>
+                        </div>
+                    </div>
+
+                    <button class="btn-primary sidebar-apply-btn" id="applyProfile">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        Apply Profile
+                    </button>
+                </div>
+
+                <!-- Quick Suggestions -->
+                <div class="sidebar-section">
+                    <div class="section-label">
+                        <i class="fa-solid fa-lightbulb"></i> Quick Prompts
+                    </div>
+                    <div class="quick-prompts">
+                        <button class="quick-prompt-chip" data-prompt="What courses can I take next semester?">
+                            <i class="fa-solid fa-arrow-right"></i> Next semester courses
+                        </button>
+                        <button class="quick-prompt-chip"
+                            data-prompt="Check if I meet prerequisites for Advanced Algorithms.">
+                            <i class="fa-solid fa-check-circle"></i> Check prerequisites
+                        </button>
+                        <button class="quick-prompt-chip" data-prompt="Create a 4-semester plan for my major.">
+                            <i class="fa-solid fa-calendar"></i> 4-semester plan
+                        </button>
+                        <button class="quick-prompt-chip" data-prompt="Which electives complement Data Structures?">
+                            <i class="fa-solid fa-puzzle-piece"></i> Elective advice
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </aside>
+
+
+        <!-- ── MAIN CHAT AREA ──────────────────────────────────── -->
+        <main class="chat-main">
+
+            <!-- Course Plan Cards section (hidden initially) -->
+            <section class="course-cards-section" id="courseCardsSection" style="display:none;">
+                <div class="cards-header">
+                    <h2 class="cards-title">
+                        <i class="fa-solid fa-layer-group"></i>
+                        Recommended Courses
+                    </h2>
+                    <span class="cards-subtitle" id="cardsSubtitle">Based on your profile</span>
+                </div>
+                <div class="course-cards-grid" id="courseCardsGrid"></div>
+            </section>
+
+            <!-- Chat container -->
+            <div class="chat-container" id="chatContainer">
+
+                <!-- Welcome splash -->
+                <div class="welcome-splash" id="welcomeSplash">
+                    <div class="welcome-orb"></div>
+                    <div class="welcome-content">
+                        <div class="welcome-icon">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <h2>Plan Your Academic Journey</h2>
+                        <p>Tell me your courses, goals, and constraints — I'll build the smartest path forward for you.
+                        </p>
+                        <div class="welcome-features">
+                            <div class="feat-chip"><i class="fa-solid fa-shield-check"></i> Prerequisite Checking</div>
+                            <div class="feat-chip"><i class="fa-solid fa-route"></i> Semester Planning</div>
+                            <div class="feat-chip"><i class="fa-solid fa-brain"></i> AI-Powered Advice</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Messages will be appended here -->
+                <div class="messages-list" id="messagesList"></div>
+
+            </div>
+
+            <!-- Clarifying questions bar (hidden initially) -->
+            <div class="clarifying-bar" id="clarifyingBar" style="display:none;">
+                <span class="clarify-label"><i class="fa-solid fa-circle-question"></i> Clarifying questions:</span>
+                <div class="clarify-chips" id="clarifyChips"></div>
+            </div>
+
+            <!-- Chat input -->
+            <div class="chat-input-area">
+                <div class="chat-input-wrapper">
+                    <button class="attachment-btn" title="Attach file (coming soon)" disabled>
+                        <i class="fa-solid fa-paperclip"></i>
+                    </button>
+                    <textarea id="chatInput" class="chat-textarea"
+                        placeholder="Ask about courses, prerequisites, or semester plans…" rows="1"></textarea>
+                    <button class="send-btn" id="sendBtn" aria-label="Send message">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </div>
+                <p class="input-disclaimer">AI responses are illustrative. Verify with your academic advisor.</p>
+            </div>
+
+        </main>
+    </div><!-- /.app-shell -->
+
+    <!-- ── MOBILE SIDEBAR TOGGLE ──────────────────────────── -->
+    <button class="sidebar-mobile-toggle" id="sidebarToggle" aria-label="Toggle sidebar">
+        <i class="fa-solid fa-sliders"></i>
+    </button>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

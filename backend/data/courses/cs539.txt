@@ -1,0 +1,9 @@
+Course: CS539 - AI System Maintenance
+
+Prerequisites:
+- CS515
+
+Description:
+Long-term management of AI products.
+
+Credits: 4

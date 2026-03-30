@@ -1,0 +1,9 @@
+Course: CS460 - Blockchain Technology
+
+Prerequisites:
+- CS340
+
+Description:
+Blockchain architecture, smart contracts.
+
+Credits: 3

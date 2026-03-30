@@ -1,0 +1,9 @@
+Course: CS630 - Software Development Course 630
+
+Prerequisites:
+- CS629
+
+Description:
+Modern development practices and applications.
+
+Credits: 4

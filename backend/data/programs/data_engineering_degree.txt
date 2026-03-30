@@ -1,0 +1,20 @@
+Program: Bachelor of Data Engineering
+
+Duration: 4 Years
+
+Core Courses:
+- CS101 Programming
+- CS110 Database Fundamentals
+- CS310 Data Mining
+- CS551 Big Data Systems
+- CS552 Streaming Systems
+
+Focus Areas:
+- Data Pipelines
+- ETL Systems
+- Big Data Processing
+
+Career Paths:
+- Data Engineer
+- Backend Data Developer
+- Pipeline Engineer

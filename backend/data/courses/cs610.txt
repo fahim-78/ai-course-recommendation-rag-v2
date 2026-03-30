@@ -1,0 +1,9 @@
+Course: CS610 - Software Development Course 610
+
+Prerequisites:
+- CS609
+
+Description:
+Modern development practices and applications.
+
+Credits: 4

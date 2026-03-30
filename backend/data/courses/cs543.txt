@@ -1,0 +1,9 @@
+Course: CS543 - Serverless Computing
+
+Prerequisites:
+- CS330
+
+Description:
+AWS Lambda, event-driven systems.
+
+Credits: 4

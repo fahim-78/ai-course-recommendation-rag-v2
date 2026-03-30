@@ -1,0 +1,9 @@
+Course: CS596 - Cybersecurity Course 596
+
+Prerequisites:
+- CS595
+
+Description:
+Advanced security concepts and applications.
+
+Credits: 4

@@ -1,0 +1,9 @@
+Course: CS618 - Cloud Architecture Course 618
+
+Prerequisites:
+- CS617
+
+Description:
+Designing cloud systems and applications.
+
+Credits: 4

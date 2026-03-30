@@ -1,0 +1,9 @@
+Course: CS621 - Cybersecurity Course 621
+
+Prerequisites:
+- CS620
+
+Description:
+Advanced security concepts and applications.
+
+Credits: 4

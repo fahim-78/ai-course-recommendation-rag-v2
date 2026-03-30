@@ -1,0 +1,9 @@
+Course: CS612 - Data Analysis Course 612
+
+Prerequisites:
+- CS611
+
+Description:
+Analyzing large datasets and applications.
+
+Credits: 4

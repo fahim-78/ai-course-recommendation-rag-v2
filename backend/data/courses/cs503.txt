@@ -1,0 +1,9 @@
+Course: CS503 - Generative AI Systems
+
+Prerequisites:
+- CS400
+
+Description:
+GANs, diffusion models, text-to-image systems.
+
+Credits: 4

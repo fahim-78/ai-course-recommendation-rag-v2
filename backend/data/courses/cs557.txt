@@ -1,0 +1,9 @@
+Course: CS557 - Network Security Advanced
+
+Prerequisites:
+- CS270
+
+Description:
+Firewalls, intrusion detection.
+
+Credits: 4

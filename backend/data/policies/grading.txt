@@ -1,0 +1,42 @@
+Policy: Grading, Prerequisites, and Academic Rules
+
+Minimum Passing Grade:
+- The minimum passing grade for any course is C.
+
+Prerequisite Grade Requirements:
+- If a prerequisite specifies a minimum grade (e.g., B), the student must achieve at least that grade.
+- If no grade is specified, a minimum grade of C is required.
+
+Prerequisite Completion Rules:
+- All prerequisites must be completed before enrolling in a course unless explicitly listed as a co-requisite.
+- A student is not eligible to enroll if prerequisite conditions are not satisfied.
+
+Co-requisite Rules:
+- Co-requisite courses must be taken in the same term.
+- If a co-requisite has already been completed with a passing grade, it does not need to be taken again.
+
+Either/Or Prerequisites:
+- If prerequisites include an “OR” condition, completing any one of the listed courses satisfies the requirement.
+
+Instructor Consent Exception:
+- Instructor consent may override prerequisite requirements.
+- Such approval must be officially granted and documented.
+
+Course Repeat Policy:
+- A student may repeat a course once to improve their grade.
+- The higher grade will be considered for prerequisite eligibility.
+
+Transfer Credit Policy:
+- Transfer courses may satisfy prerequisites if officially approved as equivalent.
+- Transfer grades do not count toward GPA but can fulfill prerequisite conditions.
+
+Enrollment Restrictions:
+- Students cannot enroll in a course if prerequisite grade requirements are not met.
+- Students attempting to bypass prerequisites without approval will be removed from the course.
+
+Academic Standing:
+- Students must be in good academic standing to enroll in advanced-level (300+) courses unless approved by the department.
+
+Credit Load Policy:
+- Maximum allowed credits per semester: 24
+- Taking more than 24 credits requires advisor approval.

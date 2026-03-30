@@ -1,0 +1,27 @@
+Program: Bachelor of Artificial Intelligence
+
+Core Requirements:
+- CS101
+- CS102
+- CS201
+- CS202
+- CS330 (Introduction to AI)
+- CS401 (Machine Learning)
+- CS430 (Natural Language Processing)
+- CS440 (Computer Vision)
+
+Electives:
+- Choose 2 from:
+  - CS310
+  - CS320
+  - CS340
+  - CS390
+
+AI Credit Requirement:
+- At least 20 credits must be AI-related courses
+
+Capstone Requirement:
+- CS499 or AI-focused project course required
+
+Credit Requirement:
+- Minimum total credits: 120

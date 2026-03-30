@@ -1,0 +1,20 @@
+Program: Bachelor of Software Architecture
+
+Duration: 4 Years
+
+Core Courses:
+- CS101 Programming
+- CS240 Web Development
+- CS360 DevOps Engineering
+- CS571 Software Architecture Patterns
+- CS546 Advanced System Design
+
+Focus Areas:
+- System Design
+- Scalability
+- Distributed Architecture
+
+Career Paths:
+- Software Architect
+- System Designer
+- Backend Architect

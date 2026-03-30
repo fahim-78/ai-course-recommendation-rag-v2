@@ -1,0 +1,9 @@
+Course: CS638 - Cloud Architecture Course 638
+
+Prerequisites:
+- CS637
+
+Description:
+Designing cloud systems and applications.
+
+Credits: 4

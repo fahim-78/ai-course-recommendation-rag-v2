@@ -1,0 +1,9 @@
+Course: CS603 - Cloud Architecture Course 603
+
+Prerequisites:
+- CS602
+
+Description:
+Designing cloud systems and applications.
+
+Credits: 4

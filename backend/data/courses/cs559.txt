@@ -1,0 +1,9 @@
+Course: CS559 - Blockchain Systems Engineering
+
+Prerequisites:
+- CS460
+
+Description:
+Smart contract systems.
+
+Credits: 4

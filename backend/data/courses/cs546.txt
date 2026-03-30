@@ -1,0 +1,9 @@
+Course: CS546 - Advanced System Design
+
+Prerequisites:
+- CS545
+
+Description:
+Large-scale distributed architectures.
+
+Credits: 4

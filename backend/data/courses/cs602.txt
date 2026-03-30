@@ -1,0 +1,9 @@
+Course: CS602 - Data Analysis Course 602
+
+Prerequisites:
+- CS601
+
+Description:
+Analyzing large datasets and applications.
+
+Credits: 4

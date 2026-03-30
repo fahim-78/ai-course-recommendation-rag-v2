@@ -1,0 +1,9 @@
+Course: CS637 - Data Analysis Course 637
+
+Prerequisites:
+- CS636
+
+Description:
+Analyzing large datasets and applications.
+
+Credits: 4

@@ -1,0 +1,9 @@
+Course: CS647 - Data Analysis Course 647
+
+Prerequisites:
+- CS646
+
+Description:
+Analyzing large datasets and applications.
+
+Credits: 4

@@ -1,0 +1,9 @@
+Course: CS632 - Data Analysis Course 632
+
+Prerequisites:
+- CS631
+
+Description:
+Analyzing large datasets and applications.
+
+Credits: 4

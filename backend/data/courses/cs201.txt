@@ -1,0 +1,9 @@
+Course: CS210 - Object Oriented Programming
+
+Prerequisites:
+- CS102
+
+Description:
+Concepts of OOP including classes, inheritance, polymorphism.
+
+Credits: 3

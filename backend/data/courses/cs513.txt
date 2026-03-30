@@ -1,0 +1,9 @@
+Course: CS513 - LLM Engineering
+
+Prerequisites:
+- CS410
+
+Description:
+Prompting, fine-tuning, embeddings.
+
+Credits: 4

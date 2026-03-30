@@ -1,0 +1,9 @@
+Course: CS563 - API Design Systems
+
+Prerequisites:
+- CS240
+
+Description:
+REST, GraphQL APIs.
+
+Credits: 4

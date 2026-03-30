@@ -1,0 +1,9 @@
+Course: CS646 - Cybersecurity Course 646
+
+Prerequisites:
+- CS645
+
+Description:
+Advanced security concepts and applications.
+
+Credits: 4

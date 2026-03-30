@@ -1,0 +1,9 @@
+Course: CS578 - Distributed File Systems
+
+Prerequisites:
+- CS320
+
+Description:
+HDFS, storage systems.
+
+Credits: 4

@@ -1,0 +1,9 @@
+Course: CS507 - Multimodal AI Systems
+
+Prerequisites:
+- CS410
+
+Description:
+Vision + language + audio fusion models.
+
+Credits: 4

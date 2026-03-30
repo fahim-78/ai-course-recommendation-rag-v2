@@ -1,0 +1,9 @@
+Course: CS542 - Cloud Native Systems
+
+Prerequisites:
+- CS330
+
+Description:
+Kubernetes, containers, orchestration.
+
+Credits: 4

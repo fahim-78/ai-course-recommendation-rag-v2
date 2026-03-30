@@ -1,0 +1,9 @@
+Course: CS544 - High Performance Computing
+
+Prerequisites:
+- CS470
+
+Description:
+GPU clusters, parallel processing.
+
+Credits: 4

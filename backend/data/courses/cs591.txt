@@ -1,0 +1,9 @@
+Course: CS591 - Cybersecurity Course 591
+
+Prerequisites:
+- CS590
+
+Description:
+Advanced security concepts and applications.
+
+Credits: 4

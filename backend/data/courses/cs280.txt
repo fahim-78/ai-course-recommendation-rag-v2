@@ -1,0 +1,9 @@
+Course: CS280 - Mobile App Development
+
+Prerequisites:
+- CS210
+
+Description:
+Android/iOS basics, mobile UI, APIs.
+
+Credits: 3

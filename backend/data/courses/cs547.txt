@@ -1,0 +1,9 @@
+Course: CS547 - Fault Tolerant Systems
+
+Prerequisites:
+- CS540
+
+Description:
+System reliability and recovery.
+
+Credits: 4

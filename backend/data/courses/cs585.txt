@@ -1,0 +1,9 @@
+Course: CS585 - Software Development Course 585
+
+Prerequisites:
+- CS584
+
+Description:
+Modern development practices and applications.
+
+Credits: 4

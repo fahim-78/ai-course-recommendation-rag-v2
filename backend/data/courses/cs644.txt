@@ -1,0 +1,9 @@
+Course: CS644 - Machine Learning Course 644
+
+Prerequisites:
+- CS643
+
+Description:
+In-depth ML algorithms and applications.
+
+Credits: 4

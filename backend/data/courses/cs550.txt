@@ -1,0 +1,9 @@
+Course: CS550 - Database Internals
+
+Prerequisites:
+- CS340
+
+Description:
+Storage engines, indexing systems.
+
+Credits: 4

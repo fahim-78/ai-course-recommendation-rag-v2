@@ -1,0 +1,9 @@
+Course: CS616 - Cybersecurity Course 616
+
+Prerequisites:
+- CS615
+
+Description:
+Advanced security concepts and applications.
+
+Credits: 4

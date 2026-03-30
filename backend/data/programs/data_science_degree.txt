@@ -1,0 +1,22 @@
+Program: Bachelor of Data Science
+
+Core Requirements:
+- CS101
+- CS102
+- CS201
+- CS202
+- CS310 (Database Systems)
+- CS390 (Big Data Analytics)
+- CS401 (Machine Learning)
+
+Electives:
+- Choose 2 from:
+  - CS330 (AI)
+  - CS430 (NLP)
+  - CS440 (Computer Vision)
+
+Math Requirement:
+- Must complete Discrete Mathematics (CS202)
+
+Credit Requirement:
+- Minimum total credits: 120

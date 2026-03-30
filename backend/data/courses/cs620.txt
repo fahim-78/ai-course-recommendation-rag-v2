@@ -1,0 +1,9 @@
+Course: CS620 - Software Development Course 620
+
+Prerequisites:
+- CS619
+
+Description:
+Modern development practices and applications.
+
+Credits: 4

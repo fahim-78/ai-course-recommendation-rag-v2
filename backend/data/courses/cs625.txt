@@ -1,0 +1,9 @@
+Course: CS625 - Software Development Course 625
+
+Prerequisites:
+- CS624
+
+Description:
+Modern development practices and applications.
+
+Credits: 4

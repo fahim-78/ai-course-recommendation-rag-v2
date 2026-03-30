@@ -1,0 +1,30 @@
+Program: Bachelor of Computer Science
+
+Core Requirements:
+- CS101
+- CS102
+- CS201
+- CS202
+- CS301
+
+Electives:
+- Choose any 4 from:
+  - CS310 (Database Systems)
+  - CS320 (Operating Systems)
+  - CS330 (AI)
+  - CS340 (Networks)
+  - CS370 (Cloud Computing)
+  - CS380 (DevOps Engineering)
+  - CS390 (Big Data Analytics)
+
+Advanced Course Requirement:
+- At least 30 credits must be from 300-level or above courses
+
+Capstone Requirement:
+- CS499 must be completed in the final year
+
+Residency Requirement:
+- At least 50% of total credits must be completed at this institution
+
+Credit Requirement:
+- Minimum total credits: 120

@@ -1,0 +1,9 @@
+Course: CS527 - Computer Vision Advanced
+
+Prerequisites:
+- CS440
+
+Description:
+Advanced CV algorithms.
+
+Credits: 4

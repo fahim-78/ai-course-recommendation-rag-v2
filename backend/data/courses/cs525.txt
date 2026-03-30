@@ -1,0 +1,9 @@
+Course: CS525 - AI Scalability
+
+Prerequisites:
+- CS520
+
+Description:
+Scaling models across clusters.
+
+Credits: 4

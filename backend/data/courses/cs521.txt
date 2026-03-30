@@ -1,0 +1,9 @@
+Course: CS521 - MLOps Pipelines
+
+Prerequisites:
+- CS360
+
+Description:
+CI/CD for ML systems.
+
+Credits: 4

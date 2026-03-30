@@ -1,0 +1,9 @@
+Course: CS534 - Trustworthy AI
+
+Prerequisites:
+- CS506
+
+Description:
+Robustness, privacy, and accountability.
+
+Credits: 4

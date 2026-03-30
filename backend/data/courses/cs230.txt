@@ -1,0 +1,9 @@
+Course: CS230 - Theory of Computation
+
+Prerequisites:
+- CS202
+
+Description:
+Automata theory, formal languages, computability.
+
+Credits: 3

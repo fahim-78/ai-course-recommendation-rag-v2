@@ -1,0 +1,9 @@
+Course: CS628 - Cloud Architecture Course 628
+
+Prerequisites:
+- CS627
+
+Description:
+Designing cloud systems and applications.
+
+Credits: 4

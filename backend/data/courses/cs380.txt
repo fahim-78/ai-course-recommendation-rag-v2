@@ -1,0 +1,12 @@
+Course: CS380 - DevOps Engineering
+
+Prerequisites:
+- CS320
+
+Co-requisite:
+- CS340
+
+Description:
+CI/CD, containerization, deployment pipelines.
+
+Credits: 3

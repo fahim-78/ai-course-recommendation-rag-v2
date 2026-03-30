@@ -1,0 +1,9 @@
+Course: CS450 - Reinforcement Learning
+
+Prerequisites:
+- CS401
+
+Description:
+Markov decision processes, Q-learning.
+
+Credits: 4

@@ -1,0 +1,9 @@
+Course: CS515 - AI Product Engineering
+
+Prerequisites:
+- CS513
+
+Description:
+Deploying AI systems at scale.
+
+Credits: 4

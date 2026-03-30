@@ -1,0 +1,9 @@
+Course: CS551 - Big Data Systems
+
+Prerequisites:
+- CS370
+
+Description:
+Hadoop, Spark architecture.
+
+Credits: 4

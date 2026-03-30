@@ -1,0 +1,9 @@
+Course: CS626 - Cybersecurity Course 626
+
+Prerequisites:
+- CS625
+
+Description:
+Advanced security concepts and applications.
+
+Credits: 4

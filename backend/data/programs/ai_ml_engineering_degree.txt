@@ -1,0 +1,21 @@
+Program: Bachelor of AI & ML Engineering
+
+Duration: 4 Years
+
+Core Courses:
+- CS101 Programming
+- CS301 Machine Learning
+- CS400 Deep Learning
+- CS410 NLP
+- CS420 Computer Vision
+- CS513 LLM Engineering
+
+Focus Areas:
+- AI Systems
+- Model Deployment
+- LLM Applications
+
+Career Paths:
+- ML Engineer
+- AI Engineer
+- LLM Engineer

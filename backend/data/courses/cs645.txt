@@ -1,0 +1,9 @@
+Course: CS645 - Software Development Course 645
+
+Prerequisites:
+- CS644
+
+Description:
+Modern development practices and applications.
+
+Credits: 4

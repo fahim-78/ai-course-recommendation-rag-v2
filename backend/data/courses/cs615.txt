@@ -1,0 +1,9 @@
+Course: CS615 - Software Development Course 615
+
+Prerequisites:
+- CS614
+
+Description:
+Modern development practices and applications.
+
+Credits: 4
